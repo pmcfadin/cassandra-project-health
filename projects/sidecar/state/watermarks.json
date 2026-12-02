@@ -2,12 +2,12 @@
   "git": "f8fee7b91c3e64725d467124b13de88fbb3afe9f",
   "git:file_change_event": "f8fee7b91c3e64725d467124b13de88fbb3afe9f",
   "git:review_event_parser_version": "2",
-  "github": "{\"apache/cassandra-sidecar\": \"Y3Vyc29yOnYyOpK0MjAyNi0xMS0yOFQwMjoyNDoyNlrPAAAAAUDlPuY=\"}",
+  "github": "{\"apache/cassandra-sidecar\": \"Y3Vyc29yOnYyOpK0MjAyNi0xMi0wMlQwMTozODo1MlrPAAAAAU2pMEc=\"}",
   "github:pr_issue_link_backfill_cursor": "{\"apache/cassandra-sidecar\": \"Y3Vyc29yOnYyOpK0MjAyNi0xMC0xMFQyMDoxNzozMVrPAAAAAR7yLc0=\"}",
   "github:pr_issue_link_backfill_done": "{\"apache/cassandra-sidecar\": true}",
   "github_commit_authors:github_commit_author": "f8fee7b91c3e64725d467124b13de88fbb3afe9f 377",
-  "jira": "2026-11-28T02:24:40+00:00",
-  "jira:patch_available_backfill_covered": "345",
-  "jira:patch_available_backfill_cursor": "CASSSIDECAR-514",
+  "jira": "2026-12-01T22:37:46+00:00",
+  "jira:patch_available_backfill_covered": "346",
+  "jira:patch_available_backfill_cursor": "CASSSIDECAR-515",
   "jira:patch_available_backfill_total": "342"
 }

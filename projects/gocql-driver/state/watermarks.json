@@ -7,7 +7,7 @@
   "github:pr_issue_link_backfill_done": "{\"apache/cassandra-gocql-driver\": true}",
   "github_commit_authors:github_commit_author": "94c308f18566b3409f5b50e772804d6fecf439f4 2222",
   "github_issues": "{\"apache/cassandra-gocql-driver\": \"Y3Vyc29yOnYyOpK0MjAyNi0xMi0wMlQxOTowMzozNVrOPInOOA==\"}",
-  "jira": "2026-11-30T18:06:20+00:00",
+  "jira": "2026-12-07T15:48:44+00:00",
   "jira:patch_available_backfill_covered": "106",
   "jira:patch_available_backfill_cursor": "CASSGO-147",
   "jira:patch_available_backfill_total": "102"

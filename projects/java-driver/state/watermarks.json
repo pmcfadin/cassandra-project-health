@@ -2,11 +2,11 @@
   "git": "c2043c577fd9a61ca196f08ac45d568f1d00e8b5",
   "git:file_change_event": "c2043c577fd9a61ca196f08ac45d568f1d00e8b5",
   "git:review_event_parser_version": "2",
-  "github": "{\"apache/cassandra-java-driver\": \"Y3Vyc29yOnYyOpK0MjAyNi0xMi0wOFQxMjo1MzoxM1rPAAAAAVR6mbs=\"}",
+  "github": "{\"apache/cassandra-java-driver\": \"Y3Vyc29yOnYyOpK0MjAyNi0xMi0xMVQyMToxNDowMlrPAAAAAVR6mbs=\"}",
   "github:pr_issue_link_backfill_cursor": "{\"apache/cassandra-java-driver\": \"Y3Vyc29yOnYyOpK0MjAyNi0wOS0yM1QyMToxMjowNFrPAAAAARNL5KE=\"}",
   "github:pr_issue_link_backfill_done": "{\"apache/cassandra-java-driver\": true}",
   "github_commit_authors:github_commit_author": "c2043c577fd9a61ca196f08ac45d568f1d00e8b5 1958",
-  "jira": "2026-12-09T11:46:24+00:00",
+  "jira": "2026-12-11T21:14:16+00:00",
   "jira:patch_available_backfill_covered": "22",
   "jira:patch_available_backfill_cursor": "CASSJAVA-137",
   "jira:patch_available_backfill_total": "22"
